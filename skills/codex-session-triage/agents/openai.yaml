@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Session Triage"
+  short_description: "Codexの会話を5つの状態で整理し、自分の確認待ちを見つける"
+  default_prompt: "$codex-session-triage 直近10件の表示名と振り分け案をプレビューして。"
